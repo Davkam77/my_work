@@ -1,0 +1,58 @@
+📋 Минимальный пакет для QA
+
+Ссылка на репозиторий или архив с кодом
+
+Всё, что у тебя сейчас в meta_ig_messenger_bot, включая .env.example, requirements.txt, app/ и prompts/.
+
+.env — только с тестовыми или пустыми токенами (боевые ключи не давать!).
+
+README / инструкция по запуску локально (тот, что мы сделали)
+
+Как создать venv
+
+Как поставить зависимости
+
+Как запустить сервер
+
+Как проверить /health
+
+Как тестировать /__debug/simulate без токенов
+
+Тестовые payload'ы (JSON-файлы)
+
+payload_ru.json — пример запроса на русском
+
+payload_ro.json — пример на румынском
+
+payload_phone.json — с номером телефона
+
+payload_webhook.json — валидный webhook-запрос от Meta
+Чтобы он мог их просто отправить через:
+
+curl.exe -X POST "http://localhost:8113/webhook" -H "Content-Type: application/json" --data-binary "@payload_webhook.json"
+
+
+Чеклист тестирования
+
+Health-check → GET /health возвращает ok=true
+
+Верификация вебхука → GET /webhook?hub_mode=subscribe&hub_verify_token=changeme-verify-token&hub_challenge=12345
+
+POST в /__debug/simulate с разными текстами
+
+Проверка, что бот выбирает правильный intent (RU и RO)
+
+Проверка fallback'а на RU, если RO пуст
+
+Проверка логики "есть номер телефона → intent collect_phone"
+
+Некорректный JSON → ответ с ошибкой
+
+Список ожидаемых ответов
+Чтобы QA знал, какой reply должен вернуться для каждого теста.
+
+Описание, что в продакшене будет по-другому
+
+Что без META_PAGE_ACCESS_TOKEN бот не отправляет ответ в IG/FB
+
+Что в тестах все ответы — только в API-ответе, не в чате

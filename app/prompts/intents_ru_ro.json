@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "key": "price_general",
+    "ru": "Здравствуйте, {client_name}! Меня зовут {manager_name}. Цена зависит от направления и формата. Могу быстро сориентировать и по акциям. Удобно оставить номер?",
+    "ro": "Bună, {client_name}! Mă numesc {manager_name}. Prețul depinde de direcție și format. Lăsați un număr și vă sunăm?"
+  },
+  {
+    "id": 2,
+    "key": "start_dates",
+    "ru": "{client_name}, старт зависит от направления — наборы идут каждый месяц. Давайте наберём и подскажем ближайшую дату. Какой номер?",
+    "ro": "{client_name}, startul depinde de direcție — avem grupe lunar. Lăsați numărul pentru detalii?"
+  },
+  {
+    "id": 3,
+    "key": "tracks_list",
+    "ru": "У нас: Программирование, Дизайн, UI/UX, Тестирование, Web, Game Dev, Кибербезопасность, Интерьер, Детские курсы. Уже выбрали направление?",
+    "ro": "Avem: Programare, Design, UI/UX, QA, Web, Game Dev, Securitate, Interior, cursuri pentru copii. Ați ales direcția?"
+  },
+  {
+    "id": 4,
+    "key": "program_scope",
+    "ru": "Программы объёмные и зависят от направления. Чтобы не перегружать, давайте созвонимся 2–3 мин и расскажем конкретно под вас. Номер?",
+    "ro": "Programele diferă după direcție. Cel mai bine explicăm la telefon în 2–3 min. Ne lăsați numărul?"
+  },
+  {
+    "id": 5,
+    "key": "format_modes",
+    "ru": "Форматы: очно в филиале, онлайн в реальном времени, или записи с проверкой. Помочь подобрать? Оставьте номер 📞",
+    "ro": "Formate: la filială, online live sau înregistrări cu feedback. Lăsați numărul 📞"
+  },
+  {
+    "id": 6,
+    "key": "locations",
+    "ru": "Филиалы: Кишинёв (Центр, Ботаника, Буюканы, Чеканы), Бельцы, Чадыр-Лунга, Комрат. В каком районе вы? Подскажу ближайший.",
+    "ro": "Filiale: Chișinău (Centru, Botanica, Buiucani, Ciocana), Bălți, Ceadîr-Lunga, Comrat. În ce zonă sunteți?"
+  },
+  {
+    "id": 7,
+    "key": "specific_module",
+    "ru": "Отдельные модули возможны. Уточним по сетке у завуча. Какой курс и модуль интересует? Оставьте номер — перезвоним с датами.",
+    "ro": "Module separate sunt posibile. Spuneți cursul și modulul; revenim cu datele. Lăsați numărul."
+  },
+  {
+    "id": 8,
+    "key": "price_short",
+    "ru": "Если кратко: от 1500 до 2990 лей/мес в зависимости от направления и оплаты. Дать точную цену по вашему курсу — наберём? Номер?",
+    "ro": "Pe scurt: de la 1500 la 2990 lei/lună. Pentru preț exact — lăsați numărul?"
+  },
+  {
+    "id": 9,
+    "key": "schedule_course",
+    "ru": "По этому курсу ближайшая группа {group_date} с графиком {group_schedule}. Удобно созвониться? Какой номер?",
+    "ro": "Următorul grup {group_date} cu orar {group_schedule}. Lăsați numărul?"
+  },
+  {
+    "id": 10,
+    "key": "collect_phone",
+    "ru": "Спасибо! Зафиксировал номер {phone}. Позвоним и всё подтвердим.",
+    "ro": "Mulțumim! Am notat numărul {phone}. Revenim cu apel."
+  },
+  {
+    "id": 11,
+    "key": "thank_you_followup",
+    "ru": "Спасибо, свяжемся в ближайшее время. Хорошего дня! 🤝",
+    "ro": "Mulțumim, revenim în curând. O zi frumoasă! 🤝"
+  },
+  {
+    "id": 12,
+    "key": "needs_assessment",
+    "ru": "Чтобы подсказать точно, скажите: для себя или для ребёнка? Какое направление ближе? Потом скину детали/стоимость.",
+    "ro": "Pentru a vă ghida corect: pentru dvs. sau pentru copil? Ce direcție e mai aproape? Apoi trimit detalii/preț."
+  },
+  {
+    "id": 13,
+    "key": "networks",
+    "ru": "Сетевые технологии: настройка/защита сетей, работа с оборудованием, подготовка к сертификациям. Дать детали и старт — оставьте номер.",
+    "ro": "Rețele: configurare/securitate, echipamente, pregătire certificări. Lăsați numărul pentru detalii."
+  },
+  {
+    "id": 14,
+    "key": "graphic_design",
+    "ru": "Графдизайн: Photoshop, Illustrator, InDesign, много практики и портфолио. Сориентировать по старту/цене? Номер?",
+    "ro": "Design grafic: Photoshop, Illustrator, InDesign, portofoliu. Pentru preț/start — numărul?"
+  },
+  {
+    "id": 15,
+    "key": "interior_design",
+    "ru": "Дизайн интерьера: стили, планировки, 3D-визуализация, реальные кейсы. Обсудим формат/стоимость по телефону? Номер?",
+    "ro": "Design interior: stiluri, planuri, 3D. Discutăm formatul/prețul la telefon? Numărul?"
+  },
+  {
+    "id": 16,
+    "key": "uiux",
+    "ru": "UI/UX: Figma, прототипы, логика взаимодействия, реальные задачи. Подходит с нуля. Дать детали/цены? Номер?",
+    "ro": "UI/UX: Figma, prototipuri, logică. Potrivit de la zero. Detalii/preț? Numărul?"
+  },
+  {
+    "id": 17,
+    "key": "kids_mca",
+    "ru": "Малая компьютерная академия: программирование, 3D, игры, дизайн. Подскажем возраст/расписание — оставьте номер.",
+    "ro": "Academia pentru copii: programare, 3D, jocuri, design. Lăsați numărul pentru vârstă/orar."
+  },
+  {
+    "id": 18,
+    "key": "kids_camp",
+    "ru": "IT-лагерь: программирование, 3D, игры, анимация, безопасность — каждый день практика. Даты и возраст — номер?",
+    "ro": "Tabără IT: programare, 3D, jocuri, animație. Pentru perioade/vârstă — numărul?"
+  },
+  {
+    "id": 19,
+    "key": "qa",
+    "ru": "QA (тестирование): быстрый вход в IT, тест-кейсы, отчёты. Дать программу/цену и ближайший старт — номер?",
+    "ro": "QA: intrare rapidă în IT. Program/preț + start — numărul?"
+  },
+  {
+    "id": 20,
+    "key": "dev_general",
+    "ru": "Разработка ПО: самый объёмный курс, несколько языков, сильная база и портфолио. Дам структуру и срок — оставьте номер.",
+    "ro": "Dezvoltare software: cel mai amplu curs. Structură + durată — numărul?"
+  }
+]

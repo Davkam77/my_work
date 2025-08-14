@@ -1,0 +1,45 @@
+# Python venv
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Env and config
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+*.out
+*.err
+
+# Test / debug payloads
+resp_*.json
+# В бою можно убрать, но для QA оставляем:
+# payload_webhook.json
+
+# IDE/project files
+.vscode/
+.idea/
+*.iml
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build / dist
+build/
+dist/
+*.egg-info/
